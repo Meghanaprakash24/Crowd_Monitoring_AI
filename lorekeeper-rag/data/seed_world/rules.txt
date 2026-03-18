@@ -1,3 +1,0 @@
-- Characters cannot know future events.
-- Death is permanent.
-- Political actions have long-term consequences.
